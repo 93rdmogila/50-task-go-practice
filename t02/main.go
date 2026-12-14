@@ -8,7 +8,7 @@ import (
 )
 
 func show(s string) {
-	fmt.Println(s, " | ", "bytes: ", len(s), " runes: ", utf8.RuneCountInString(s))
+	fmt.Printf("%s | bytes=%d runes=%d", s, len(s), utf8.RuneCountInString(s))
 }
 func main() {
 	scanner := bufio.NewScanner(os.Stdin)
